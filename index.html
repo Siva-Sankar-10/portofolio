@@ -140,6 +140,7 @@ function openTabFromHash(){
   if(sectionIdsForTabs.includes(id))activateTab(id);
 }
 const sectionIdsForTabs=['projects','experience','skills','education','achievements'];
+activateTab('projects');
 openTabFromHash();
 addEventListener('hashchange',openTabFromHash);
 const cursor=document.getElementById('cursor');if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduced){addEventListener('pointermove',e=>{cursor.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';},{passive:true});}
